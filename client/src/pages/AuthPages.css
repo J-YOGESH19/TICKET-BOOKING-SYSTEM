@@ -1,0 +1,80 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.auth-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: var(--shadow);
+}
+
+.auth-subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+select.input-base {
+  appearance: none;
+  cursor: pointer;
+}
+
+select.input-base option {
+  background: var(--bg-card);
+}
+
+.auth-redirect {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.auth-redirect a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Toast styling */
+.toast {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.toast-error {
+  background: rgba(255, 101, 132, 0.1);
+  color: var(--danger);
+  border: 1px solid var(--danger);
+}
+
+.toast-success {
+  background: rgba(67, 233, 123, 0.1);
+  color: var(--success);
+  border: 1px solid var(--success);
+}
